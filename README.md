@@ -40,8 +40,8 @@ library.
 It needs Python 3.12 or newer. It has no dependencies.
 
 Copy the exact pip command from the
-[latest release notes](https://github.com/curlewlabs-com/android-page-align/releases/latest)
-to install that release:
+[latest release notes](https://github.com/curlewlabs-com/android-page-align/releases/latest).
+The template below shows where the release tag goes.
 
 ```sh
 pip install 'git+https://github.com/curlewlabs-com/android-page-align@<tag>'
