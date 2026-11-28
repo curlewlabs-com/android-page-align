@@ -39,9 +39,15 @@ library.
 
 It needs Python 3.12 or newer. It has no dependencies.
 
-```sh
-pip install git+https://github.com/curlewlabs-com/android-page-align@v0.3.0
+Copy the exact pip command from the
+[latest release notes](https://github.com/curlewlabs-com/android-page-align/releases/latest).
+The template below shows where the release tag goes.
 
+```sh
+pip install 'git+https://github.com/curlewlabs-com/android-page-align@<tag>'
+```
+
+```sh
 android-page-align app/build/outputs/apk/release/app-release.apk
 android-page-align app/build/outputs/bundle/release/app-release.aab
 android-page-align build/arm64-v8a/libfoo.so
